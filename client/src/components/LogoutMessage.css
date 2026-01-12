@@ -1,0 +1,54 @@
+.logout-message-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  text-align: center;
+  background: linear-gradient(to right, #f7f9fc, #e6f7ff);
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  animation: fadeInOut 5s ease-in-out forwards;
+}
+
+.logout-message-container h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  animation: slideIn 2s ease-out;
+}
+
+.logout-message-container p {
+  font-size: 1.1rem;
+  margin: 5px 0;
+  opacity: 0;
+  animation: fadeInText 2s ease forwards;
+}
+
+.logout-message-container p:nth-child(2) {
+  animation-delay: 0.5s;
+}
+.logout-message-container p:nth-child(3) {
+  animation-delay: 1.5s;
+}
+.logout-message-container p:nth-child(4) {
+  animation-delay: 2s;
+}
+
+/* Fade-in and out */
+@keyframes fadeInOut {
+  0% { opacity: 0; }
+  10% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+/* Fade-in text */
+@keyframes fadeInText {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Slide-in title */
+@keyframes slideIn {
+  from { transform: translateY(-30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}

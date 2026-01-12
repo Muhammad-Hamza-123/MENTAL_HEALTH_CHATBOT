@@ -1,0 +1,87 @@
+/* Container with gradient background */
+.landing-container {
+  min-height: 100vh;
+  background: linear-gradient(to right, #ece9e6, #ffffff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+/* Card box in the center */
+.landing-card {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 188, 212, 0.15);
+  text-align: center;
+  animation: slideFadeIn 0.8s ease;
+  max-width: 500px;
+  width: 100%;
+}
+
+/* Animated Title */
+.animated-title {
+  font-size: 2.2rem;
+  font-weight: bold;
+  background: linear-gradient(to right, #2c09dd, #2403fe, #05ece0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 20px;
+  animation: fadeInSlideDown 1.5s ease;
+}
+
+/* Subtitle */
+.landing-subtitle {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 30px;
+}
+
+/* Buttons Layout */
+.landing-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* Button Styling */
+.landing-btn {
+  background-color: #00acc1;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.landing-btn:hover {
+  background-color: #00838f;
+}
+
+/* Slide and Fade Animations */
+@keyframes slideFadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInSlideDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
